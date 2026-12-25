@@ -78,7 +78,7 @@ crate-type = ["rlib"]
 
 [workspace.dependencies]
 optionstratlib = { version = "0.24", default-features = false, features = ["pricing"] }
-orderbook-rs = { version = "0.15", features = ["special_orders"] }
+orderbook-rs = { version = "0.16", features = ["special_orders"] }
 uuid = { version = "1.27", features = ["v4", "v5"] }
 # Must track the `async-nats` line orderbook-rs uses, so both crates share one
 # `jetstream::Context`: orderbook-rs 0.15 (like 0.12.1 through 0.14) is on async-nats
