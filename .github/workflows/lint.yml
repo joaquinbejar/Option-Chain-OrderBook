@@ -33,7 +33,7 @@ jobs:
           sudo apt-get update && sudo apt-get install -y make libfontconfig1-dev pkg-config
 
       - name: Install Rust
-        uses: dtolnay/rust-toolchain@67ef31d5b988238dd797d409d6f9574278e20537 # pinned 2026-06-27
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # pinned 2026-06-27
         with:
           toolchain: stable
           components: clippy
